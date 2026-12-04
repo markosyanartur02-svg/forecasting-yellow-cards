@@ -457,3 +457,208 @@
 2026-11-13 08:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
 2026-11-13 08:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
 2026-11-13 08:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-13 17:41 top-up 2627
+2026-11-13 17:41   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-13 17:41   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-13 17:41   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-14 08:30 top-up 2627
+2026-11-14 08:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-14 08:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-14 08:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-14 17:32 top-up 2627
+2026-11-14 17:33   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-14 17:33   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-14 17:33   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-15 08:38 top-up 2627
+2026-11-15 08:38   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-15 08:38   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-15 08:38   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-15 17:31 top-up 2627
+2026-11-15 17:31   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-15 17:31   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-15 17:31   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-16 08:31 top-up 2627
+2026-11-16 08:31   network is not up yet -- waiting up to 10 minutes (this is normal just after the Mac wakes)
+2026-11-16 08:49   network came up after about 40s
+2026-11-16 08:54   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-16 08:54   WARNING: football-data is behind -- 15 match(es) played 2026-11-14 to 2026-11-14 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-16 08:54   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-16 08:54   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-16 17:34 top-up 2627
+2026-11-16 17:34   2627/E2: updated 158 -> 163 rows (live site)
+2026-11-16 18:17   done: 1 updated, 3 unchanged, 0 refused, 0 unavailable
+2026-11-16 18:17   WARNING: football-data is behind -- 10 match(es) played 2026-11-14 to 2026-11-14 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-16 18:17   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-16 18:17   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-17 08:34 top-up 2627
+2026-11-17 08:34   2627/E3: updated 164 -> 174 rows (live site)
+2026-11-17 08:34   done: 1 updated, 3 unchanged, 0 refused, 0 unavailable
+2026-11-17 08:34   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-17 08:34   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-17 17:33 top-up 2627
+2026-11-17 17:33   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-17 18:25   could not check whether football-data is behind (RuntimeError)
+2026-11-17 18:25   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-17 18:25   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-18 08:31 top-up 2627
+2026-11-18 08:32   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-18 08:32   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-18 08:32   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-18 17:34 top-up 2627
+2026-11-18 17:34   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-18 17:34   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-18 17:34   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-19 08:35 top-up 2627
+2026-11-19 08:35   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-19 08:35   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-19 08:35   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-19 17:30 top-up 2627
+2026-11-19 17:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-19 17:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-19 17:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-20 08:37 top-up 2627
+2026-11-20 08:37   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-20 08:37   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-20 08:37   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-20 17:30 top-up 2627
+2026-11-20 17:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-20 17:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-20 17:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-21 08:39 top-up 2627
+2026-11-21 08:40   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-21 08:40   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-21 08:40   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-21 17:38 top-up 2627
+2026-11-21 17:38   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-21 17:38   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-21 17:38   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-22 08:34 top-up 2627
+2026-11-22 08:34   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-22 08:34   WARNING: football-data is behind -- 1 match(es) played 2026-11-20 to 2026-11-20 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-22 08:34   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-22 08:34   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-22 17:43 top-up 2627
+2026-11-22 17:44   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-22 17:44   WARNING: football-data is behind -- 1 match(es) played 2026-11-20 to 2026-11-20 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-22 17:44   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-22 17:44   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-23 08:30 top-up 2627
+2026-11-23 08:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-23 08:30   WARNING: football-data is behind -- 42 match(es) played 2026-11-20 to 2026-11-21 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-23 08:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-23 08:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-23 17:32 top-up 2627
+2026-11-23 17:32   2627/E0: updated 100 -> 109 rows (live site)
+2026-11-23 17:32   2627/E1: updated 180 -> 192 rows (live site)
+2026-11-23 17:32   2627/E2: updated 163 -> 175 rows (live site)
+2026-11-23 17:33   2627/E3: updated 174 -> 186 rows (live site)
+2026-11-23 17:33   done: 4 updated, 0 unchanged, 0 refused, 0 unavailable
+2026-11-23 17:33   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-23 17:33   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-24 08:30 top-up 2627
+2026-11-24 08:30   2627/E0: updated 109 -> 110 rows (live site)
+2026-11-24 08:45   done: 1 updated, 3 unchanged, 0 refused, 0 unavailable
+2026-11-24 08:46   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-24 08:46   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-24 17:30 top-up 2627
+2026-11-24 17:56   2627/E1: REFUSED — source has 180 rows, we already have 192. Keeping ours.
+2026-11-24 17:56   done: 0 updated, 3 unchanged, 1 refused, 0 unavailable
+2026-11-24 17:56   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-24 17:56   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-25 08:30 top-up 2627
+2026-11-25 08:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-25 08:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-25 08:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-25 17:30 top-up 2627
+2026-11-25 17:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-25 17:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-25 17:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-26 08:44 top-up 2627
+2026-11-26 08:44   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-26 08:44   WARNING: football-data is behind -- 14 match(es) played 2026-11-24 to 2026-11-24 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-26 08:44   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-26 08:44   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-26 17:30 top-up 2627
+2026-11-26 17:30   2627/E1: updated 192 -> 204 rows (live site)
+2026-11-26 17:30   2627/E2: updated 175 -> 179 rows (live site)
+2026-11-26 17:30   2627/E3: updated 186 -> 188 rows (live site)
+2026-11-26 17:30   done: 3 updated, 1 unchanged, 0 refused, 0 unavailable
+2026-11-26 17:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-26 17:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-27 08:32 top-up 2627
+2026-11-27 08:32   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-27 08:32   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-27 08:32   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-27 17:41 top-up 2627
+2026-11-27 17:41   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-27 17:41   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-27 17:41   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-28 08:33 top-up 2627
+2026-11-28 08:33   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-28 08:33   WARNING: football-data is behind -- 1 match(es) played 2026-11-26 to 2026-11-26 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-28 08:33   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-28 08:33   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-28 17:30 top-up 2627
+2026-11-28 17:31   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-28 17:31   WARNING: football-data is behind -- 1 match(es) played 2026-11-26 to 2026-11-26 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-28 17:31   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-28 17:31   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-29 08:30 top-up 2627
+2026-11-29 08:31   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-29 08:31   WARNING: football-data is behind -- 3 match(es) played 2026-11-26 to 2026-11-27 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-29 08:31   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-29 08:31   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-29 17:35 top-up 2627
+2026-11-29 17:35   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-29 17:35   WARNING: football-data is behind -- 3 match(es) played 2026-11-26 to 2026-11-27 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-29 17:35   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-29 17:35   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-30 08:30 top-up 2627
+2026-11-30 08:30   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-11-30 08:30   WARNING: football-data is behind -- 39 match(es) played 2026-11-26 to 2026-11-28 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-11-30 08:30   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-30 08:30   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-11-30 17:35 top-up 2627
+2026-11-30 17:35   2627/E0: updated 110 -> 120 rows (live site)
+2026-11-30 17:36   2627/E1: updated 204 -> 216 rows (live site)
+2026-11-30 17:36   2627/E2: updated 179 -> 191 rows (live site)
+2026-11-30 17:36   2627/E3: updated 188 -> 200 rows (live site)
+2026-11-30 17:36   done: 4 updated, 0 unchanged, 0 refused, 0 unavailable
+2026-11-30 17:36   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-11-30 17:36   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-01 08:40 top-up 2627
+2026-12-01 08:40   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-01 08:40   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-01 08:40   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-01 17:34 top-up 2627
+2026-12-01 17:34   network is not up yet -- waiting up to 10 minutes (this is normal just after the Mac wakes)
+2026-12-01 17:51   network came up after about 20s
+2026-12-01 17:51   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-01 17:51   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-01 17:51   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-02 08:31 top-up 2627
+2026-12-02 08:31   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-02 08:31   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-02 08:31   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-02 17:36 top-up 2627
+2026-12-02 17:36   network is not up yet -- waiting up to 10 minutes (this is normal just after the Mac wakes)
+2026-12-02 17:40   network came up after about 40s
+2026-12-02 18:11   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-02 18:11   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-02 18:11   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-03 08:32 top-up 2627
+2026-12-03 08:33   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-03 08:33   WARNING: football-data is behind -- 24 match(es) played 2026-12-01 to 2026-12-01 have no result published yet. Nothing to fix here: they arrive when football-data updates, and the next run fetches them.
+2026-12-03 08:33   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-03 08:33   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-03 17:33 top-up 2627
+2026-12-03 17:33   2627/E0: updated 120 -> 129 rows (live site)
+2026-12-03 17:34   2627/E2: updated 191 -> 203 rows (live site)
+2026-12-03 17:34   2627/E3: updated 200 -> 211 rows (live site)
+2026-12-03 17:34   done: 3 updated, 1 unchanged, 0 refused, 0 unavailable
+2026-12-03 17:34   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-03 17:34   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
+2026-12-04 08:42 top-up 2627
+2026-12-04 08:43   done: 0 updated, 4 unchanged, 0 refused, 0 unavailable
+2026-12-04 08:43   NOTE: card counts for the most recent few days may not be filled in yet -- football-data publishes results and other stats before cards. See loader.flag_unconfirmed_cards.
+2026-12-04 08:43   NOTE: 2627 is the holdout. Fetching it is not a look — no model was scored here.
