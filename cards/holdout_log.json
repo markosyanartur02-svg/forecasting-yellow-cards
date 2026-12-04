@@ -157,5 +157,16 @@
     },
     "note": "accumulating forward test on 263 fixtures; the first 46 pre-registered 18-20 Sep 2026, the rest from the weekly sheets; every prediction fixed before kick-off; scored on a copy of the workbook with results to 25 Nov filled in; the workbook itself was open in Excel",
     "at": "2026-12-04T12:10:38+00:00"
+  },
+  {
+    "model": "NBGLM forward test, betting simulation",
+    "n": 264,
+    "holdout_definition": [
+      "2627"
+    ],
+    "profit_eur_sheet_rule_6pct": 20.98,
+    "bets": 114,
+    "note": "hypothetical: bookmaker priced as the league-average baseline (NB) on over/under 3.5 with a 6% margin, 5 EUR stakes, the sheet's 5-point edge rule. Not real prices; real bookmakers price far better than the league average.",
+    "at": "2026-12-04T12:19:45+00:00"
   }
 ]
